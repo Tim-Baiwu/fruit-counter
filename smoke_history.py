@@ -11,8 +11,11 @@ ROOT=Path(__file__).resolve().parent
 def app(directory):
     log=directory/'server.log'
     with log.open('wb') as f:
-        proc=subprocess.Popen([sys.executable,'-u',str(ROOT/'app.py'),'--port','0','--db',str(directory/'history.sqlite3')],
-                cwd=ROOT,stdout=f,stderr=subprocess.STDOUT,creationflags=getattr(subprocess,'CREATE_NO_WINDOW',0))
+        env=os.environ.copy(); exe=sys.executable
+        if os.name=='nt' and sys.prefix!=sys.base_prefix:
+            env['__PYVENV_LAUNCHER__']=sys.executable;exe=sys._base_executable
+        proc=subprocess.Popen([exe,'-u',str(ROOT/'app.py'),'--port','0','--db',str(directory/'history.sqlite3')],
+                env=env,cwd=ROOT,stdout=f,stderr=subprocess.STDOUT,creationflags=getattr(subprocess,'CREATE_NO_WINDOW',0))
         try:
             for _ in range(900):
                 report=log.read_text('utf-8',errors='replace')
@@ -73,4 +76,5 @@ def main():
             call('/scenes/123456',code=404)
     print('PASS · JPEG / PNG, explicit save, empty scene, restart, exact records and image bytes, JSON / CSV selection and all')
 if __name__=='__main__':main()
+
 
