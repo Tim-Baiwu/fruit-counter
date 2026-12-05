@@ -1,0 +1,258 @@
+scene_04.jpg,Codex,visual annotation
+scene_08.jpg,Codex,visual annotation
+scene_02.jpg,Codex,visual annotation
+scene_03.jpg,Codex,visual annotation
+scene_05.jpg,Codex,visual annotation
+scene_07.jpg,Codex,visual annotation
+scene_09.jpg,Codex,visual annotation
+scene_10.jpg,Codex,visual annotation
+scene_11.jpg,Codex,visual annotation
+scene_04.jpg,Participant,both boxes redrawn; left box relabeled apple_piece by Codex
+scene_05.jpg,Participant,drew one apple_piece box
+scene_08.jpg,Participant,drew one orange and two orange_piece boxes
+scene_07.jpg,Participant,drew one banana box
+scene_09.jpg,Codex,removed right-hand mandarin after participant review
+hard_01_38382939.jpg,Codex,visual annotation
+hard_04_115955402.jpg,Codex,visual annotation
+hard_15_93964880.jpg,Codex,visual annotation
+hard_06_79370782.jpg,Codex,visual annotation
+hard_21_203324606.jpg,Codex,visual annotation
+hard_07_54290714.jpg,Codex,visual annotation
+hard_08_54290716.jpg,Codex,visual annotation
+hard_24_138179958.jpg,Codex,visual annotation
+hard_24_3476123.jpg,Codex,visual annotation
+hard_25_128920585.jpg,Codex,visual annotation
+hard_11_178824167.jpg,Codex,visual annotation
+hard_12_36685459.jpg,Codex,visual annotation
+hard_13_3596924.jpg,Codex,visual annotation
+hard_14_19100136.jpg,Codex,visual annotation
+hard_03_111067668.jpg,Codex,visual annotation
+hard_22_167389157.jpg,Codex,visual annotation
+hard_14_83636008.jpg,Codex,visual annotation
+hard_25_179500146.jpg,Codex,visual annotation
+hard_16_100258472.jpg,Codex,visual annotation
+studio_Pear_1.jpg,Codex,visual source review; studio boxes from foreground mask
+studio_Pear_2.jpg,Codex,visual source review; studio boxes from foreground mask
+studio_Pear_Abate_1.jpg,Codex,visual source review; studio boxes from foreground mask
+studio_Pear_Forelle_1.jpg,Codex,visual source review; studio boxes from foreground mask
+studio_Pear_Monster_1.jpg,Codex,visual source review; studio boxes from foreground mask
+studio_Pear_Red_1.jpg,Codex,visual source review; studio boxes from foreground mask
+studio_Pear_Stone_1.jpg,Codex,visual source review; studio boxes from foreground mask
+studio_Pear_Williams_1.jpg,Codex,visual source review; studio boxes from foreground mask
+studio_Apple_Braeburn_1.jpg,Codex,visual source review; studio boxes from foreground mask
+studio_Apple_Golden_1.jpg,Codex,visual source review; studio boxes from foreground mask
+studio_Apple_Granny_Smith_1.jpg,Codex,visual source review; studio boxes from foreground mask
+studio_Apple_Red_Delicious_1.jpg,Codex,visual source review; studio boxes from foreground mask
+studio_Banana_1.jpg,Codex,visual source review; studio boxes from foreground mask
+studio_Banana_Red_1.jpg,Codex,visual source review; studio boxes from foreground mask
+studio_Orange_1.jpg,Codex,visual source review; studio boxes from foreground mask
+studio_Mandarine_1.jpg,Codex,visual source review; studio boxes from foreground mask
+studio_Clementine_1.jpg,Codex,visual source review; studio boxes from foreground mask
+studio_Lemon_1.jpg,Codex,visual source review; studio boxes from foreground mask
+studio_Quince_1.jpg,Codex,visual source review; studio boxes from foreground mask
+studio_Kiwi_1.jpg,Codex,visual source review; studio boxes from foreground mask
+studio_Avocado_1.jpg,Codex,visual source review; studio boxes from foreground mask
+studio_Mango_1.jpg,Codex,visual source review; studio boxes from foreground mask
+studio_Peach_1.jpg,Codex,visual source review; studio boxes from foreground mask
+studio_Nectarine_1.jpg,Codex,visual source review; studio boxes from foreground mask
+studio_Apricot_1.jpg,Codex,visual source review; studio boxes from foreground mask
+studio_Plum_1.jpg,Codex,visual source review; studio boxes from foreground mask
+studio_Tomato_Cherry_Red_1.jpg,Codex,visual source review; studio boxes from foreground mask
+studio_Pepper_Orange_1.jpg,Codex,visual source review; studio boxes from foreground mask
+studio_Pepper_Green_1.jpg,Codex,visual source review; studio boxes from foreground mask
+studio_Potato_Red_1.jpg,Codex,visual source review; studio boxes from foreground mask
+studio_Onion_White_1.jpg,Codex,visual source review; studio boxes from foreground mask
+studio_Beetroot_1.jpg,Codex,visual source review; studio boxes from foreground mask
+studio_Grapefruit_Pink_1.jpg,Codex,visual source review; studio boxes from foreground mask
+studio_Pomegranate_1.jpg,Codex,visual source review; studio boxes from foreground mask
+studio_Pomelo_Sweetie_1.jpg,Codex,visual source review; studio boxes from foreground mask
+hard_31_137085029.jpg,Codex,visual annotation
+hard_32_64189445.jpg,Codex,visual annotation
+hard_34_51675281.jpg,Codex,visual annotation
+hard_34_52118762.jpg,Codex,visual annotation
+hard_02_38382943.jpg,Codex,visual annotation
+hard_40_64302106.jpg,Codex,visual annotation
+hard_36_181200474.jpg,Codex,visual annotation
+hard_36_181796555.jpg,Codex,visual annotation
+hard_37_152011754.jpg,Codex,visual annotation
+hard_38_55965056.jpg,Codex,visual annotation
+hard_40_10389225.jpg,Codex,visual annotation
+hard_31_3171305.jpg,Codex,visual annotation
+hard_35_32968896.jpg,Codex,visual annotation
+rgb_apple_78.jpg,Codex,RGB-only YOLO11s proposals visually reviewed; whole/piece edits; original XML unused
+rgb_apple_80.jpg,Codex,RGB-only YOLO11s proposals visually reviewed; whole/piece edits; original XML unused
+rgb_apple_81.jpg,Codex,RGB-only YOLO11s proposals visually reviewed; whole/piece edits; original XML unused
+rgb_apple_82.jpg,Codex,RGB-only YOLO11s proposals visually reviewed; whole/piece edits; original XML unused
+rgb_apple_83.jpg,Codex,RGB-only YOLO11s proposals visually reviewed; whole/piece edits; original XML unused
+rgb_apple_85.jpg,Codex,RGB-only YOLO11s proposals visually reviewed; whole/piece edits; original XML unused
+rgb_apple_86.jpg,Codex,RGB-only YOLO11s proposals visually reviewed; whole/piece edits; original XML unused
+rgb_apple_87.jpg,Codex,RGB-only YOLO11s proposals visually reviewed; whole/piece edits; original XML unused
+rgb_apple_89.jpg,Codex,RGB-only YOLO11s proposals visually reviewed; whole/piece edits; original XML unused
+rgb_apple_90.jpg,Codex,RGB-only YOLO11s proposals visually reviewed; whole/piece edits; original XML unused
+rgb_apple_91.jpg,Codex,RGB-only YOLO11s proposals visually reviewed; whole/piece edits; original XML unused
+rgb_apple_92.jpg,Codex,RGB-only YOLO11s proposals visually reviewed; whole/piece edits; original XML unused
+rgb_apple_93.jpg,Codex,RGB-only YOLO11s proposals visually reviewed; whole/piece edits; original XML unused
+rgb_banana_77.jpg,Codex,RGB-only YOLO11s proposals visually reviewed; whole/piece edits; original XML unused
+rgb_banana_79.jpg,Codex,RGB-only YOLO11s proposals visually reviewed; whole/piece edits; original XML unused
+rgb_banana_80.jpg,Codex,RGB-only YOLO11s proposals visually reviewed; whole/piece edits; original XML unused
+rgb_banana_81.jpg,Codex,RGB-only YOLO11s proposals visually reviewed; whole/piece edits; original XML unused
+rgb_banana_84.jpg,Codex,RGB-only YOLO11s proposals visually reviewed; whole/piece edits; original XML unused
+rgb_banana_87.jpg,Codex,RGB-only YOLO11s proposals visually reviewed; whole/piece edits; original XML unused
+rgb_banana_88.jpg,Codex,RGB-only YOLO11s proposals visually reviewed; whole/piece edits; original XML unused
+rgb_banana_89.jpg,Codex,RGB-only YOLO11s proposals visually reviewed; whole/piece edits; original XML unused
+rgb_banana_90.jpg,Codex,RGB-only YOLO11s proposals visually reviewed; whole/piece edits; original XML unused
+rgb_mixed_25.jpg,Codex,RGB-only YOLO11s proposals visually reviewed; whole/piece edits; original XML unused
+rgb_orange_77.jpg,Codex,RGB-only YOLO11s proposals visually reviewed; whole/piece edits; original XML unused
+rgb_orange_78.jpg,Codex,RGB-only YOLO11s proposals visually reviewed; whole/piece edits; original XML unused
+rgb_orange_80.jpg,Codex,RGB-only YOLO11s proposals visually reviewed; whole/piece edits; original XML unused
+rgb_orange_81.jpg,Codex,RGB-only YOLO11s proposals visually reviewed; whole/piece edits; original XML unused
+rgb_orange_82.jpg,Codex,RGB-only YOLO11s proposals visually reviewed; whole/piece edits; original XML unused
+rgb_orange_83.jpg,Codex,RGB-only YOLO11s proposals visually reviewed; whole/piece edits; original XML unused
+rgb_orange_84.jpg,Codex,RGB-only YOLO11s proposals visually reviewed; whole/piece edits; original XML unused
+rgb_orange_85.jpg,Codex,RGB-only YOLO11s proposals visually reviewed; whole/piece edits; original XML unused
+rgb_orange_86.jpg,Codex,RGB-only YOLO11s proposals visually reviewed; whole/piece edits; original XML unused
+rgb_orange_87.jpg,Codex,RGB-only YOLO11s proposals visually reviewed; whole/piece edits; original XML unused
+rgb_orange_89.jpg,Codex,RGB-only YOLO11s proposals visually reviewed; whole/piece edits; original XML unused
+rgb_orange_91.jpg,Codex,RGB-only YOLO11s proposals visually reviewed; whole/piece edits; original XML unused
+rgb_orange_92.jpg,Codex,RGB-only YOLO11s proposals visually reviewed; whole/piece edits; original XML unused
+rgb_orange_94.jpg,Codex,RGB-only YOLO11s proposals visually reviewed; whole/piece edits; original XML unused
+rgb_orange_95.jpg,Codex,RGB-only YOLO11s proposals visually reviewed; whole/piece edits; original XML unused
+rgb_apple_1.jpg,Codex,RGB-only YOLO11s proposals visually reviewed; whole/piece edits; original XML unused
+rgb_apple_10.jpg,Codex,RGB-only YOLO11s proposals visually reviewed; whole/piece edits; original XML unused
+rgb_apple_12.jpg,Codex,RGB-only YOLO11s proposals visually reviewed; whole/piece edits; original XML unused
+rgb_apple_14.jpg,Codex,RGB-only YOLO11s proposals visually reviewed; whole/piece edits; original XML unused
+rgb_apple_15.jpg,Codex,RGB-only YOLO11s proposals visually reviewed; whole/piece edits; original XML unused
+rgb_apple_16.jpg,Codex,RGB-only YOLO11s proposals visually reviewed; whole/piece edits; original XML unused
+rgb_apple_17.jpg,Codex,RGB-only YOLO11s proposals visually reviewed; whole/piece edits; original XML unused
+rgb_apple_19.jpg,Codex,RGB-only YOLO11s proposals visually reviewed; whole/piece edits; original XML unused
+rgb_apple_2.jpg,Codex,RGB-only YOLO11s proposals visually reviewed; whole/piece edits; original XML unused
+rgb_apple_21.jpg,Codex,RGB-only YOLO11s proposals visually reviewed; whole/piece edits; original XML unused
+rgb_apple_22.jpg,Codex,RGB-only YOLO11s proposals visually reviewed; whole/piece edits; original XML unused
+rgb_apple_23.jpg,Codex,RGB-only YOLO11s proposals visually reviewed; whole/piece edits; original XML unused
+rgb_apple_25.jpg,Codex,RGB-only YOLO11s proposals visually reviewed; whole/piece edits; original XML unused
+rgb_apple_26.jpg,Codex,RGB-only YOLO11s proposals visually reviewed; whole/piece edits; original XML unused
+rgb_apple_27.jpg,Codex,RGB-only YOLO11s proposals visually reviewed; whole/piece edits; original XML unused
+rgb_apple_28.jpg,Codex,RGB-only YOLO11s proposals visually reviewed; whole/piece edits; original XML unused
+rgb_apple_29.jpg,Codex,RGB-only YOLO11s proposals visually reviewed; whole/piece edits; original XML unused
+rgb_apple_32.jpg,Codex,RGB-only YOLO11s proposals visually reviewed; whole/piece edits; original XML unused
+rgb_apple_33.jpg,Codex,RGB-only YOLO11s proposals visually reviewed; whole/piece edits; original XML unused
+rgb_apple_35.jpg,Codex,RGB-only YOLO11s proposals visually reviewed; whole/piece edits; original XML unused
+rgb_apple_36.jpg,Codex,RGB-only YOLO11s proposals visually reviewed; whole/piece edits; original XML unused
+rgb_apple_37.jpg,Codex,RGB-only YOLO11s proposals visually reviewed; whole/piece edits; original XML unused
+rgb_apple_38.jpg,Codex,RGB-only YOLO11s proposals visually reviewed; whole/piece edits; original XML unused
+rgb_apple_4.jpg,Codex,RGB-only YOLO11s proposals visually reviewed; whole/piece edits; original XML unused
+rgb_apple_42.jpg,Codex,RGB-only YOLO11s proposals visually reviewed; whole/piece edits; original XML unused
+rgb_apple_44.jpg,Codex,RGB-only YOLO11s proposals visually reviewed; whole/piece edits; original XML unused
+rgb_apple_45.jpg,Codex,RGB-only YOLO11s proposals visually reviewed; whole/piece edits; original XML unused
+rgb_apple_48.jpg,Codex,RGB-only YOLO11s proposals visually reviewed; whole/piece edits; original XML unused
+rgb_apple_51.jpg,Codex,RGB-only YOLO11s proposals visually reviewed; whole/piece edits; original XML unused
+rgb_apple_53.jpg,Codex,RGB-only YOLO11s proposals visually reviewed; whole/piece edits; original XML unused
+rgb_apple_54.jpg,Codex,RGB-only YOLO11s proposals visually reviewed; whole/piece edits; original XML unused
+rgb_apple_56.jpg,Codex,RGB-only YOLO11s proposals visually reviewed; whole/piece edits; original XML unused
+rgb_apple_57.jpg,Codex,RGB-only YOLO11s proposals visually reviewed; whole/piece edits; original XML unused
+rgb_apple_59.jpg,Codex,RGB-only YOLO11s proposals visually reviewed; whole/piece edits; original XML unused
+rgb_apple_6.jpg,Codex,RGB-only YOLO11s proposals visually reviewed; whole/piece edits; original XML unused
+rgb_apple_61.jpg,Codex,RGB-only YOLO11s proposals visually reviewed; whole/piece edits; original XML unused
+rgb_apple_66.jpg,Codex,RGB-only YOLO11s proposals visually reviewed; whole/piece edits; original XML unused
+rgb_apple_67.jpg,Codex,RGB-only YOLO11s proposals visually reviewed; whole/piece edits; original XML unused
+rgb_apple_68.jpg,Codex,RGB-only YOLO11s proposals visually reviewed; whole/piece edits; original XML unused
+rgb_apple_69.jpg,Codex,RGB-only YOLO11s proposals visually reviewed; whole/piece edits; original XML unused
+rgb_apple_7.jpg,Codex,RGB-only YOLO11s proposals visually reviewed; whole/piece edits; original XML unused
+rgb_apple_71.jpg,Codex,RGB-only YOLO11s proposals visually reviewed; whole/piece edits; original XML unused
+rgb_apple_72.jpg,Codex,RGB-only YOLO11s proposals visually reviewed; whole/piece edits; original XML unused
+rgb_apple_73.jpg,Codex,RGB-only YOLO11s proposals visually reviewed; whole/piece edits; original XML unused
+rgb_apple_74.jpg,Codex,RGB-only YOLO11s proposals visually reviewed; whole/piece edits; original XML unused
+rgb_apple_75.jpg,Codex,RGB-only YOLO11s proposals visually reviewed; whole/piece edits; original XML unused
+rgb_apple_76.jpg,Codex,RGB-only YOLO11s proposals visually reviewed; whole/piece edits; original XML unused
+rgb_apple_8.jpg,Codex,RGB-only YOLO11s proposals visually reviewed; whole/piece edits; original XML unused
+rgb_apple_9.jpg,Codex,RGB-only YOLO11s proposals visually reviewed; whole/piece edits; original XML unused
+rgb_banana_1.jpg,Codex,RGB-only YOLO11s proposals visually reviewed; whole/piece edits; original XML unused
+rgb_banana_2.jpg,Codex,RGB-only YOLO11s proposals visually reviewed; whole/piece edits; original XML unused
+rgb_banana_23.jpg,Codex,RGB-only YOLO11s proposals visually reviewed; whole/piece edits; original XML unused
+rgb_banana_24.jpg,Codex,RGB-only YOLO11s proposals visually reviewed; whole/piece edits; original XML unused
+rgb_banana_26.jpg,Codex,RGB-only YOLO11s proposals visually reviewed; whole/piece edits; original XML unused
+rgb_banana_29.jpg,Codex,RGB-only YOLO11s proposals visually reviewed; whole/piece edits; original XML unused
+rgb_banana_3.jpg,Codex,RGB-only YOLO11s proposals visually reviewed; whole/piece edits; original XML unused
+rgb_banana_30.jpg,Codex,RGB-only YOLO11s proposals visually reviewed; whole/piece edits; original XML unused
+rgb_banana_34.jpg,Codex,RGB-only YOLO11s proposals visually reviewed; whole/piece edits; original XML unused
+rgb_banana_36.jpg,Codex,RGB-only YOLO11s proposals visually reviewed; whole/piece edits; original XML unused
+rgb_banana_38.jpg,Codex,RGB-only YOLO11s proposals visually reviewed; whole/piece edits; original XML unused
+rgb_banana_39.jpg,Codex,RGB-only YOLO11s proposals visually reviewed; whole/piece edits; original XML unused
+rgb_banana_40.jpg,Codex,RGB-only YOLO11s proposals visually reviewed; whole/piece edits; original XML unused
+rgb_banana_41.jpg,Codex,RGB-only YOLO11s proposals visually reviewed; whole/piece edits; original XML unused
+rgb_banana_44.jpg,Codex,RGB-only YOLO11s proposals visually reviewed; whole/piece edits; original XML unused
+rgb_banana_45.jpg,Codex,RGB-only YOLO11s proposals visually reviewed; whole/piece edits; original XML unused
+rgb_banana_46.jpg,Codex,RGB-only YOLO11s proposals visually reviewed; whole/piece edits; original XML unused
+rgb_banana_49.jpg,Codex,RGB-only YOLO11s proposals visually reviewed; whole/piece edits; original XML unused
+rgb_banana_55.jpg,Codex,RGB-only YOLO11s proposals visually reviewed; whole/piece edits; original XML unused
+rgb_banana_59.jpg,Codex,RGB-only YOLO11s proposals visually reviewed; whole/piece edits; original XML unused
+rgb_banana_61.jpg,Codex,RGB-only YOLO11s proposals visually reviewed; whole/piece edits; original XML unused
+rgb_banana_62.jpg,Codex,RGB-only YOLO11s proposals visually reviewed; whole/piece edits; original XML unused
+rgb_banana_66.jpg,Codex,RGB-only YOLO11s proposals visually reviewed; whole/piece edits; original XML unused
+rgb_banana_69.jpg,Codex,RGB-only YOLO11s proposals visually reviewed; whole/piece edits; original XML unused
+rgb_banana_70.jpg,Codex,RGB-only YOLO11s proposals visually reviewed; whole/piece edits; original XML unused
+rgb_banana_71.jpg,Codex,RGB-only YOLO11s proposals visually reviewed; whole/piece edits; original XML unused
+rgb_banana_73.jpg,Codex,RGB-only YOLO11s proposals visually reviewed; whole/piece edits; original XML unused
+rgb_banana_75.jpg,Codex,RGB-only YOLO11s proposals visually reviewed; whole/piece edits; original XML unused
+rgb_banana_76.jpg,Codex,RGB-only YOLO11s proposals visually reviewed; whole/piece edits; original XML unused
+rgb_mixed_1.jpg,Codex,RGB-only YOLO11s proposals visually reviewed; whole/piece edits; original XML unused
+rgb_mixed_12.jpg,Codex,RGB-only YOLO11s proposals visually reviewed; whole/piece edits; original XML unused
+rgb_mixed_13.jpg,Codex,RGB-only YOLO11s proposals visually reviewed; whole/piece edits; original XML unused
+rgb_mixed_14.jpg,Codex,RGB-only YOLO11s proposals visually reviewed; whole/piece edits; original XML unused
+rgb_mixed_15.jpg,Codex,RGB-only YOLO11s proposals visually reviewed; whole/piece edits; original XML unused
+rgb_mixed_18.jpg,Codex,RGB-only YOLO11s proposals visually reviewed; whole/piece edits; original XML unused
+rgb_mixed_2.jpg,Codex,RGB-only YOLO11s proposals visually reviewed; whole/piece edits; original XML unused
+rgb_mixed_3.jpg,Codex,RGB-only YOLO11s proposals visually reviewed; whole/piece edits; original XML unused
+rgb_mixed_5.jpg,Codex,RGB-only YOLO11s proposals visually reviewed; whole/piece edits; original XML unused
+rgb_mixed_6.jpg,Codex,RGB-only YOLO11s proposals visually reviewed; whole/piece edits; original XML unused
+rgb_mixed_7.jpg,Codex,RGB-only YOLO11s proposals visually reviewed; whole/piece edits; original XML unused
+rgb_orange_10.jpg,Codex,RGB-only YOLO11s proposals visually reviewed; whole/piece edits; original XML unused
+rgb_orange_12.jpg,Codex,RGB-only YOLO11s proposals visually reviewed; whole/piece edits; original XML unused
+rgb_orange_16.jpg,Codex,RGB-only YOLO11s proposals visually reviewed; whole/piece edits; original XML unused
+rgb_orange_18.jpg,Codex,RGB-only YOLO11s proposals visually reviewed; whole/piece edits; original XML unused
+rgb_orange_20.jpg,Codex,RGB-only YOLO11s proposals visually reviewed; whole/piece edits; original XML unused
+rgb_orange_22.jpg,Codex,RGB-only YOLO11s proposals visually reviewed; whole/piece edits; original XML unused
+rgb_orange_24.jpg,Codex,RGB-only YOLO11s proposals visually reviewed; whole/piece edits; original XML unused
+rgb_orange_25.jpg,Codex,RGB-only YOLO11s proposals visually reviewed; whole/piece edits; original XML unused
+rgb_orange_26.jpg,Codex,RGB-only YOLO11s proposals visually reviewed; whole/piece edits; original XML unused
+rgb_orange_28.jpg,Codex,RGB-only YOLO11s proposals visually reviewed; whole/piece edits; original XML unused
+rgb_orange_31.jpg,Codex,RGB-only YOLO11s proposals visually reviewed; whole/piece edits; original XML unused
+rgb_orange_32.jpg,Codex,RGB-only YOLO11s proposals visually reviewed; whole/piece edits; original XML unused
+rgb_orange_34.jpg,Codex,RGB-only YOLO11s proposals visually reviewed; whole/piece edits; original XML unused
+rgb_orange_36.jpg,Codex,RGB-only YOLO11s proposals visually reviewed; whole/piece edits; original XML unused
+rgb_orange_37.jpg,Codex,RGB-only YOLO11s proposals visually reviewed; whole/piece edits; original XML unused
+rgb_orange_38.jpg,Codex,RGB-only YOLO11s proposals visually reviewed; whole/piece edits; original XML unused
+rgb_orange_40.jpg,Codex,RGB-only YOLO11s proposals visually reviewed; whole/piece edits; original XML unused
+rgb_orange_47.jpg,Codex,RGB-only YOLO11s proposals visually reviewed; whole/piece edits; original XML unused
+rgb_orange_48.jpg,Codex,RGB-only YOLO11s proposals visually reviewed; whole/piece edits; original XML unused
+rgb_orange_49.jpg,Codex,RGB-only YOLO11s proposals visually reviewed; whole/piece edits; original XML unused
+rgb_orange_5.jpg,Codex,RGB-only YOLO11s proposals visually reviewed; whole/piece edits; original XML unused
+rgb_orange_50.jpg,Codex,RGB-only YOLO11s proposals visually reviewed; whole/piece edits; original XML unused
+rgb_orange_52.jpg,Codex,RGB-only YOLO11s proposals visually reviewed; whole/piece edits; original XML unused
+rgb_orange_53.jpg,Codex,RGB-only YOLO11s proposals visually reviewed; whole/piece edits; original XML unused
+rgb_orange_55.jpg,Codex,RGB-only YOLO11s proposals visually reviewed; whole/piece edits; original XML unused
+rgb_orange_56.jpg,Codex,RGB-only YOLO11s proposals visually reviewed; whole/piece edits; original XML unused
+rgb_orange_57.jpg,Codex,RGB-only YOLO11s proposals visually reviewed; whole/piece edits; original XML unused
+rgb_orange_58.jpg,Codex,RGB-only YOLO11s proposals visually reviewed; whole/piece edits; original XML unused
+rgb_orange_59.jpg,Codex,RGB-only YOLO11s proposals visually reviewed; whole/piece edits; original XML unused
+rgb_orange_61.jpg,Codex,RGB-only YOLO11s proposals visually reviewed; whole/piece edits; original XML unused
+rgb_orange_62.jpg,Codex,RGB-only YOLO11s proposals visually reviewed; whole/piece edits; original XML unused
+rgb_orange_7.jpg,Codex,RGB-only YOLO11s proposals visually reviewed; whole/piece edits; original XML unused
+rgb_orange_70.jpg,Codex,RGB-only YOLO11s proposals visually reviewed; whole/piece edits; original XML unused
+rgb_orange_71.jpg,Codex,RGB-only YOLO11s proposals visually reviewed; whole/piece edits; original XML unused
+rgb_orange_73.jpg,Codex,RGB-only YOLO11s proposals visually reviewed; whole/piece edits; original XML unused
+rgb_orange_74.jpg,Codex,RGB-only YOLO11s proposals visually reviewed; whole/piece edits; original XML unused
+rgb_orange_75.jpg,Codex,RGB-only YOLO11s proposals visually reviewed; whole/piece edits; original XML unused
+rgb_orange_8.jpg,Codex,RGB-only YOLO11s proposals visually reviewed; whole/piece edits; original XML unused
+hard_33_74295352.jpg,Codex,visual review
+hard_12_93872920.jpg,Codex,visual review
+hard_13_123637244.jpg,Codex,visual review
+hard_23_150534837.jpg,Codex,visual review
+hard_33_68049495.jpg,Codex,visual review
+hard_09_11493498.jpg,Codex,visual review
+rgb_banana_80.jpg,Codex,visual instance-by-instance QA before production selection
+rgb_banana_87.jpg,Codex,visual instance-by-instance QA before production selection
+rgb_banana_89.jpg,Codex,visual instance-by-instance QA before production selection
+rgb_banana_81.jpg,Codex,visual instance-by-instance QA before production selection
+hard_32_97955065.jpg,Codex,visual instance-by-instance QA before production selection
+rgb_orange_77.jpg,Codex,visual instance-by-instance QA before production selection

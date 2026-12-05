@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Фруктовый учёт · Проверка фото</title>
+<style>
+:root{--ink:#172f25;--muted:#52655a;--line:#d4dbd1;--paper:#fafbf6;--leaf:#c8ee80}*{box-sizing:border-box}
+body{margin:0;background:#f0f3ea;color:var(--ink);font:16px/1.45 Inter,"Segoe UI",sans-serif}header{background:#173b2b;color:white}
+.bar,main{max-width:1320px;margin:auto;padding:0 clamp(18px,4vw,64px)}.bar{height:72px;display:flex;align-items:center;gap:12px}
+.mark{background:var(--leaf);color:#173b2b;border-radius:9px;padding:4px 9px;font:bold 21px monospace}.brand{font-weight:700;font-size:21px}.local{margin-left:auto;color:#d3e4d2;font-size:14px}
+main{padding-top:36px;padding-bottom:44px}.heading{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:22px}
+h1,h2,h3,p{margin:0}h1{font-family:Georgia,serif;font-weight:500;font-size:clamp(34px,4.7vw,62px);letter-spacing:-.045em;line-height:1.1}h2{font-size:20px}h3{font-size:15px}
+button,select{font:inherit;color:inherit;cursor:pointer}button{border:1px solid var(--line);background:white;border-radius:8px;padding:9px 15px}button:hover{background:#e8efdf}.upload{background:var(--leaf);border-color:#a6c86d;font-weight:650}.upload:hover{background:#b5df69}
+.grid{display:grid;grid-template-columns:minmax(0,1.85fr) minmax(295px,1fr);gap:18px;align-items:start}.card{border:1px solid var(--line);border-radius:14px;background:var(--paper);overflow:hidden}
+.toolbar,.foot,.side{padding:18px 20px}.toolbar,.foot,.top,.toggle{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}.toolbar{border-bottom:1px solid var(--line)}
+select{border:1px solid var(--line);background:white;border-radius:6px;padding:6px;max-width:100%}.stage{background:#e1e5da;min-height:290px;height:clamp(300px,44vw,520px);display:grid;place-items:center;padding:14px}
+canvas{display:block;max-width:100%;max-height:100%;width:auto;height:auto}.foot{font-size:13px;color:var(--muted);border-top:1px solid var(--line);overflow-wrap:anywhere}.side{display:grid;gap:20px}
+.total{font:500 56px/1 Georgia,serif}.toggle{border-block:1px solid var(--line);padding:12px 0;font-size:15px}.toggle input{width:20px;height:20px;accent-color:#32754d}
+table{border-collapse:collapse;width:100%;font-size:15px}th,td{text-align:right;padding:11px 3px;border-bottom:1px solid var(--line);font-variant-numeric:tabular-nums}th:first-child,td:first-child{text-align:left}th{font-weight:500;color:var(--muted);font-size:13px}
+.dot{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:9px}.small{font-size:13px;color:var(--muted)}#status{margin-bottom:12px;min-height:20px}.activeDrop{outline:3px dashed #397049;outline-offset:-5px}
+details{padding:0 20px 15px}summary{cursor:pointer;font-weight:600}#list{padding-left:24px}#list li{margin:6px 0}
+@media(max-width:820px){.grid{grid-template-columns:1fr}.bar{height:58px}.heading{align-items:flex-start;flex-wrap:wrap}.stage{height:min(62vw,420px)}}
+</style>
+<link rel="stylesheet" href="/history.css">
+<header><div class="bar"><span class="mark" aria-hidden="true">⌗</span><span class="brand">Фруктовый учёт</span><span class="local" id="model">Локальная модель · CPU</span></div></header>
+<main>
+<nav aria-label="Разделы"><button id="analysis-tab" aria-pressed="true">Проверка фото</button><button id="history-tab" aria-pressed="false">История <span id="badge">·</span></button></nav>
+<div id="analysis-panel"><div class="heading"><h1>Проверка фотографии</h1><button class="upload" id="open">↑ Загрузить фото</button></div>
+<input id="file" type="file" accept="image/jpeg,image/png" hidden>
+<p class="small" id="status" role="status"></p>
+<div class="grid"><section class="card"><div class="toolbar"><h2>Предсказания модели</h2>
+<select id="sample" aria-label="Пример фотографии"><option value="" disabled>Своя фотография</option><option value="pears">Пример · Груши</option><option value="oranges">Пример · Апельсин и дольки</option><option value="lemons">Пример · Лимоны</option></select></div>
+<div class="stage" id="stage"><canvas id="canvas" width="1" height="1" aria-label="Фотография с рамками модели"></canvas></div>
+<div class="foot"><span id="name">—</span><span>JPEG / PNG · до 16 МБ</span></div></section>
+<section class="card"><div class="side"><div class="top"><h2>Обнаружено</h2><span class="total" id="total">—</span></div>
+<label class="toggle">Учитывать дольки<input id="pieces" type="checkbox" role="switch"></label>
+<table><thead><tr><th>Вид</th><th>Целые</th><th id="piecehead" hidden>Дольки</th></tr></thead><tbody id="rows"></tbody></table>
+<p class="small" id="meta"></p>
+<div class="save-area"><button id="save" class="primary" disabled>Сохранить сцену</button><p id="save-hint" class="small" role="status"></p></div></div><details><summary>Список рамок</summary><ol id="list"></ol></details></section></div>
+<section class="card side" style="margin-top:18px"><h2>Пищевая ценность порции</h2>
+<p>Обнаруженные виды отмечены в таблице. Введи суммарную массу съедобной части каждого фрукта в граммах, включая дольки, которые входят в твою порцию.</p>
+<div style="overflow:auto"><table><caption style="text-align:left">Свежие фрукты · значения на 100 г</caption>
+<thead><tr><th>Фрукт / источник USDA</th><th>ккал</th><th>Белки, г</th><th>Жиры, г</th><th>Углеводы, г</th><th>Масса порции, г</th></tr></thead>
+<tbody id="foods"></tbody></table></div><output id="nutrition" aria-live="polite"></output></section></div>
+<section id="history-panel" hidden>
+<div class="heading"><h1>История сцен</h1><button id="refresh">Обновить</button></div>
+<p class="intro">Здесь хранятся сохранённые фотографии и исходные ответы модели. Открой сцену для просмотра или отметь записи для выгрузки.</p>
+<div class="card exportbar" id="exportbar" hidden>
+<div><h2>Выгрузка результатов</h2><p class="small">В файл войдут целые плоды и дольки по отдельности.</p></div>
+<div class="export-controls"><select id="format" aria-label="Формат выгрузки"><option value="json">JSON</option><option value="csv">CSV</option></select>
+<button id="export-selected" class="primary" disabled>Скачать выбранные</button><button id="export-all">Скачать всё</button></div></div>
+<div class="selection" id="selection" hidden><label><input type="checkbox" id="pick-page"> Отметить страницу</label><button id="clear">Снять выбор</button></div>
+<p class="small" role="status" id="history-msg"></p>
+<div id="cards"></div>
+<div class="card empty" id="empty" hidden><h2>Пока нет сохранённых сцен</h2><p>Открой фотографию, дождись результата и нажми «Сохранить сцену».</p><button class="primary" id="back">К проверке фото</button></div>
+<div id="pages" hidden><button id="prev">← Назад</button><span id="page"></span><button id="next">Далее →</button></div>
+</section></main>
+<script>
+const el=id=>document.getElementById(id),canvas=el('canvas'),ctx=canvas.getContext('2d');
+const kinds=['apple','banana','pear','orange'],names=['Яблоко','Банан','Груша','Апельсин'],colors=['#f57783','#f3cb4e','#72ce90','#ff984d'];
+const foods=[[171688,52,.26,.17,13.81],[173944,89,1.09,.33,22.84],[169118,57,.36,.14,15.23],[169097,47,.94,.12,11.75]];
+function portion(){
+ const totals=[0,0,0,0];let mass=0;
+ for(const [i,input] of Array.from(el('foods').querySelectorAll('input')).entries()){
+  if(!input.validity.valid){el('nutrition').textContent='Введи неотрицательную массу в граммах.';return}
+  const grams=Number(input.value);mass+=grams;
+  totals.forEach((_,j)=>totals[j]+=foods[i][j+1]*grams/100);
+ }
+ const fmt=n=>n.toLocaleString('ru',{maximumFractionDigits:2});
+ el('nutrition').textContent=mass?'На порцию '+fmt(mass)+' г: '+fmt(totals[0])+' ккал · белки '+fmt(totals[1])+' г · жиры '+fmt(totals[2])+' г · углеводы '+fmt(totals[3])+' г':'Введите массу для расчёта порции.';
+}
+foods.forEach(([id,...values],i)=>{
+ const row=el('foods').insertRow(),link=document.createElement('a');link.href='https://fdc.nal.usda.gov/food-details/'+id+'/nutrients';link.target='_blank';link.rel='noopener';link.textContent=names[i];const fruitCell=row.insertCell(),found=document.createElement('small');found.id='found-'+kinds[i];found.style.color='#366342';fruitCell.append(link,found);
+ values.forEach(v=>row.insertCell().textContent=v.toLocaleString('ru'));
+ const input=document.createElement('input');input.type='number';input.min='0';input.step='any';input.placeholder='0';input.style.width='6em';input.setAttribute('aria-label','Масса в граммах: '+names[i]);input.oninput=portion;row.insertCell().append(input);
+});portion();
+let result=null,photo=null,request=0;
+function render(){
+ syncSave();
+ const pieces=el('pieces').checked, counts=kinds.map(()=>[0,0]);el('piecehead').hidden=!pieces;
+ el('list').replaceChildren();el('rows').replaceChildren();
+ if(photo){canvas.width=photo.naturalWidth;canvas.height=photo.naturalHeight;ctx.drawImage(photo,0,0)}
+ const visible=(result?.boxes||[]).filter(b=>pieces||!b.label.endsWith('_piece'));
+ const scale=canvas.width/Math.max(1,canvas.clientWidth);
+ for(const b of visible){
+  const k=kinds.indexOf(b.label.split('_')[0]), part=b.label.endsWith('_piece');counts[k][Number(part)]++;
+  const title=names[k]+(part?' · часть':'')+' '+Math.round(b.confidence*100)+'%';
+  const li=document.createElement('li');li.textContent=title;el('list').append(li);
+  const [x,y,r,t]=b.xyxy.map((v,i)=>v*(i%2?canvas.height:canvas.width));
+  ctx.strokeStyle=colors[k];ctx.lineWidth=2*scale;ctx.strokeRect(x,y,r-x,t-y);
+  ctx.font='bold '+(12*scale)+'px sans-serif';const width=ctx.measureText(title).width+8*scale;
+  const lx=Math.max(0,Math.min(x,canvas.width-width)), ly=Math.max(0,y-20*scale);
+  ctx.fillStyle=colors[k];ctx.fillRect(lx,ly,width,20*scale);ctx.fillStyle='#112317';ctx.fillText(title,lx+4*scale,ly+14*scale);
+ }
+ for(const [k,name] of names.entries()){const row=el('rows').insertRow();row.insertCell().innerHTML='<span class="dot" style="background:'+colors[k]+'"></span>'+name;
+  row.insertCell().textContent=result?counts[k][0]:'—';if(pieces)row.insertCell().textContent=result?counts[k][1]:'—'}
+ kinds.forEach((k,i)=>el('found-'+k).textContent=counts[i][0]+counts[i][1]?' · на фото':'');
+ el('total').textContent=result?visible.length:'—';
+ el('meta').textContent=result?'Порог для целых '+Math.round(result.threshold*100)+'%'+(pieces?' · для долек '+Math.round(result.piece_threshold*100)+'%':''):'';
+}
+async function analyze(file,sample){
+ el('foods').querySelectorAll('input').forEach(input=>input.value='');portion();
+ const seq=++request;result=null;photo=null;canvas.width=1;canvas.height=1;render();
+ el('status').textContent='Модель обрабатывает фотографию…';el('name').textContent=file?.name||el('sample').selectedOptions[0].text;
+ try{
+  if(!file){const source=await fetch('/sample/'+sample);if(!source.ok)throw Error('Пример недоступен.');file=await source.blob()}
+  if(file.size>16*1024*1024)throw Error('Размер файла превышает 16 МБ.');
+  const res=await fetch('/detect',{method:'POST',body:file});const data=await res.json();if(!res.ok)throw Error(data.error);
+  const img=new Image();img.src=data.preview;await img.decode();if(seq!==request)return;
+  result=data;photo=img;el('model').textContent=(result.model||'YOLO11n')+' · CPU';render();el('status').textContent=data.boxes.length?'Обработка завершена.':'Обработка завершена. Модель не обнаружила объектов.';
+ }catch(e){if(seq===request)el('status').textContent=e.message}
+}
+function upload(file){if(file){el('sample').value='';analyze(file)}}
+el('open').onclick=()=>el('file').click();el('file').onchange=e=>{upload(e.target.files[0]);e.target.value=''};
+el('sample').onchange=e=>analyze(null,e.target.value);el('pieces').onchange=render;
+el('stage').ondragover=e=>{e.preventDefault();el('stage').classList.add('activeDrop')};
+el('stage').ondragleave=()=>el('stage').classList.remove('activeDrop');
+el('stage').ondrop=e=>{e.preventDefault();el('stage').classList.remove('activeDrop');upload(e.dataTransfer.files[0])};
+window.addEventListener('resize',()=>{if(window.syncSave && !el('analysis-panel').hidden)render()});
+</script><script src="/history.js"></script></html>
+

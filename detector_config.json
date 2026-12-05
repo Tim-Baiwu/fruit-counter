@@ -1,0 +1,35 @@
+{
+  "weights": "models/fruit.pt",
+  "sha256": "7ab115a3428e38080a4078a1b29e73ccf95cd4975e4ba9bebcc3c9997032b910",
+  "imgsz": 640,
+  "confidence": 0.1,
+  "classes": [
+    "apple",
+    "banana",
+    "pear",
+    "orange",
+    "apple_piece",
+    "banana_piece",
+    "pear_piece",
+    "orange_piece"
+  ],
+  "status": "development candidate; not competition freeze",
+  "display_name": "YOLO11s · Whole + MobileNetV3",
+  "citrus_check": {
+    "weights": "models/citrus.pth",
+    "sha256": "5c1a416349c4cf298f2a6a5e2600ed0ee55e604713578f5e74e6bc8bcaef7997"
+  },
+  "whole": {
+    "mode": "check",
+    "threshold": 0.24,
+    "models": [
+      {
+        "weights": "models/whole.pt",
+        "sha256": "deb49afbb478bafd87dcf38005efea0641d77c30f5a35239a631b8072fadbcf1",
+        "size": 416
+      }
+    ],
+    "head": "models/crop_head.pth",
+    "head_sha256": "17acaf8ecdbeb0b84c2db6636a516c83bfe8f095d104e2733c610014302b77ca"
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "utc": "2026-12-05T14:33:30.665829+00:00",
+  "files": {
+    "competition.py": "8d32c75ed99f2a59e455d3ee93616d2366b32490a3ebc6e8fccd1f32d6f9e9b3",
+    "app.py": "437337c2d77ad93c8d51a6152d8f3631a51eec6e289a90f19fc6eea381fbc5b4",
+    "history_api.py": "3ff2c69eb3e0b68a3600ca5db482f717d9c04a127bb2c2c4d0960c9c6d71aa43",
+    "scene_store.py": "004969674620300909a613dae7191a638ef8c5d492fcef843c4049c1adc4a66f",
+    "fruit_inference.py": "3c2b18611dedde31fd993e43c60f5b715b567ae27960c8d4b3f8a3b410cba3bf",
+    "whole_pipeline.py": "4fbfbf3ac2b92bce0f15ae98004cd2fca40d3bd60706bc892d092d7666185186",
+    "crop_check.py": "d85dfcec67cf980593da87209ef06d70bc0e70675b529b93f73b0a0e4ec58721",
+    "verify_citrus.py": "1919fcda9a3e790cb2af5d3c904a047f4f95a248737fd48db7ab3c000a9ff231",
+    "select_threshold.py": "3a42f78c918e4cd043afeb23e162b906be8b100b8448044cff411289f84308c7",
+    "check_dataset.py": "b2247639cf300c2f8f74b34a625987af5f330e68cb009f4b558263b1d9f5dfe0",
+    "detector_config.json": "4879662d5c00349e128c530e96a5cbb4ac9dad7ceeedf37a1bbceef7a5a8e3db",
+    "requirements-training.txt": "d6986ad2a5d6e2b1c6fb776f03ad2856fb84bb136291fd442c5cb00e3d1e35cd",
+    "models/citrus.pth": "5c1a416349c4cf298f2a6a5e2600ed0ee55e604713578f5e74e6bc8bcaef7997",
+    "models/crop_head.pth": "17acaf8ecdbeb0b84c2db6636a516c83bfe8f095d104e2733c610014302b77ca",
+    "models/fruit.pt": "7ab115a3428e38080a4078a1b29e73ccf95cd4975e4ba9bebcc3c9997032b910",
+    "models/whole.pt": "deb49afbb478bafd87dcf38005efea0641d77c30f5a35239a631b8072fadbcf1"
+  },
+  "environment": {
+    "torch": "2.15.0",
+    "torchvision": "0.29.2",
+    "ultralytics": "8.4.226",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python": "5.1.0.95"
+  },
+  "config": {
+    "weights": "models/fruit.pt",
+    "sha256": "7ab115a3428e38080a4078a1b29e73ccf95cd4975e4ba9bebcc3c9997032b910",
+    "imgsz": 640,
+    "confidence": 0.1,
+    "classes": [
+      "apple",
+      "banana",
+      "pear",
+      "orange",
+      "apple_piece",
+      "banana_piece",
+      "pear_piece",
+      "orange_piece"
+    ],
+    "status": "development candidate; not competition freeze",
+    "display_name": "YOLO11s · Whole + MobileNetV3",
+    "citrus_check": {
+      "weights": "models/citrus.pth",
+      "sha256": "5c1a416349c4cf298f2a6a5e2600ed0ee55e604713578f5e74e6bc8bcaef7997"
+    },
+    "whole": {
+      "mode": "check",
+      "threshold": 0.24,
+      "models": [
+        {
+          "weights": "models/whole.pt",
+          "sha256": "deb49afbb478bafd87dcf38005efea0641d77c30f5a35239a631b8072fadbcf1",
+          "size": 416
+        }
+      ],
+      "head": "models/crop_head.pth",
+      "head_sha256": "17acaf8ecdbeb0b84c2db6636a516c83bfe8f095d104e2733c610014302b77ca"
+    }
+  }
+}
