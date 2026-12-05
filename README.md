@@ -8,9 +8,8 @@ Windows, Python 3.12 x64, CPU. Из папки клона в PowerShell выпо
 
 ```powershell
 py -3.12 -m venv .venv
-.\.venv\Scripts\Activate.ps1
-python -m pip install -r requirements.txt
-python app.py
+.\.venv\Scripts\python.exe -m pip install -r requirements.txt
+.\.venv\Scripts\python.exe app.py
 ```
 
 Если активация запрещена, используй `.\.venv\Scripts\python.exe` вместо `python` в командах установки и запуска. Открой [приложение](http://127.0.0.1:8765/) на этом же компьютере. Для остановки нажми Ctrl+C. Для повторного запуска достаточно последней команды в том же окружении.
